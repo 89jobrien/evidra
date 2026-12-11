@@ -12,20 +12,20 @@ persistence for redacted agent-harness evidence, plus an append-only layer of de
 Dependencies point inward:
 
 ```text
-evidra-cli     -> evidra-store    -> evidra-core
+evidra     -> evidra-store    -> evidra-core
                -> evidra-adapters -> evidra-core
 evidra-engine  -> evidra-core
 ```
 
 - `evidra-core`: domain types and ports; no SQLite, CLI, Git, HTTP, or LLM dependencies.
 - `evidra-engine`: deterministic banding (ADR-009) and redaction inheritance (ADR-010). Performs
-  no I/O and does not depend on `evidra-store`. Not yet consumed by `evidra-cli`; it is a leaf
+  no I/O and does not depend on `evidra-store`. Not yet consumed by `evidra`; it is a leaf
   consumer of `evidra-core`.
 - `evidra-store`: persistence adapters implementing core ports.
 - `evidra-adapters`: bounded agent-harness JSONL normalization into validated
   `AgentHarnessEvent` values plus secure repository-local inbox lifecycle; it does not persist
   observations. Git, Cargo, CI, and manual input adapters remain future work.
-- `evidra-cli`: composition root, command parsing, and rendering; no business rules.
+- `evidra`: composition root, command parsing, and rendering; no business rules.
 
 Longer-form documentation lives alongside this guide: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 for the crate layout and the constraints behind it, [`docs/CONVENTIONS.md`](docs/CONVENTIONS.md)
@@ -50,7 +50,7 @@ taskit check pre-commit # pre-commit checks
 taskit test run --affected         # tests for crates touched by the working tree
 taskit test run --crate-name NAME # one crate
 
-cargo run -p evidra-cli -- --help  # not a gate; taskit has no equivalent
+cargo run -p evidra -- --help  # not a gate; taskit has no equivalent
 ```
 
 `taskit check ci` runs more than the four gates below — it also compiles all test binaries, checks

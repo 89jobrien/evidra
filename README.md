@@ -27,12 +27,12 @@ assumptions, controls, policy enforcement, and entropy analysis remain future wo
 ## Quickstart
 
 ```bash
-cargo run -p evidra-cli -- init
-cargo run -p evidra-cli -- note --summary "Removed stale generated artifacts"
-cargo run -p evidra-cli -- observation list
-cargo run -p evidra-cli -- observation list --json
-cargo run -p evidra-cli -- ingest
-cargo run -p evidra-cli -- ingest --json
+cargo run -p evidra -- init
+cargo run -p evidra -- note --summary "Removed stale generated artifacts"
+cargo run -p evidra -- observation list
+cargo run -p evidra -- observation list --json
+cargo run -p evidra -- ingest
+cargo run -p evidra -- ingest --json
 ```
 
 ## Changelog
@@ -79,7 +79,7 @@ remain attributed claims. Do not grant inbox write access to untrusted producers
 | `evidra-engine`   | Deterministic facet banding and redaction inheritance        |
 | `evidra-store`    | SQLite persistence adapter                                   |
 | `evidra-adapters` | Bounded JSONL normalization and secure local inbox lifecycle |
-| `evidra-cli`      | CLI composition root and rendering                           |
+| `evidra`          | CLI composition root and rendering                           |
 
 ## Documentation
 

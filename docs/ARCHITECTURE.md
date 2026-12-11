@@ -34,7 +34,7 @@ That single constraint has consequences that explain most of the codebase:
 Dependencies point inward. Nothing depends outward.
 
 ```text
-evidra-cli     -> evidra-store    -> evidra-core
+evidra     -> evidra-store    -> evidra-core
                -> evidra-adapters -> evidra-core
 evidra-engine  -> evidra-core
 ```
@@ -45,7 +45,7 @@ evidra-engine  -> evidra-core
 | `evidra-engine`   | Banding, redaction inheritance, facet projection | I/O of any kind; depends on `evidra-store`    |
 | `evidra-store`    | SQLite persistence implementing core ports       | Business rules; deciding what a value _means_ |
 | `evidra-adapters` | Bounded JSONL normalization; inbox lifecycle     | Persisting observations                       |
-| `evidra-cli`      | Composition root, argument parsing, rendering    | Business rules                                |
+| `evidra`          | Composition root, argument parsing, rendering    | Business rules                                |
 
 `AGENTS.md` records the rule that governs additions: **do not add a crate without a distinct
 responsibility that cannot fit an existing boundary.** Two boundaries exist that no crate may

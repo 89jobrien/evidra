@@ -272,22 +272,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "evidra-adapters"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "evidra-core",
- "miette",
- "rustix",
- "serde",
- "serde_json",
- "tempfile",
- "thiserror",
- "ulid",
-]
-
-[[package]]
-name = "evidra-cli"
+name = "evidra"
 version = "0.1.0"
 dependencies = [
  "anyhow",
@@ -301,6 +286,21 @@ dependencies = [
  "rusqlite",
  "serde_json",
  "tempfile",
+ "ulid",
+]
+
+[[package]]
+name = "evidra-adapters"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "evidra-core",
+ "miette",
+ "rustix",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "thiserror",
  "ulid",
 ]
 

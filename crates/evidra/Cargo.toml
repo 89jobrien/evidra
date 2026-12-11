@@ -1,5 +1,5 @@
 [package]
-name = "evidra-cli"
+name = "evidra"
 description = "Command-line interface for Evidra"
 version.workspace = true
 edition.workspace = true
@@ -7,7 +7,6 @@ rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 readme = "../../README.md"
-publish = false
 
 [[bin]]
 name = "evidra"

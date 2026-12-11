@@ -24,7 +24,7 @@ supporting and refuting evidence links; supersession by chain (ADR-008); banded 
 (ADR-009); redaction inheritance (ADR-010); banded confidence (ADR-011).
 
 Landed across `f80a00e` and `adc99cf`: the domain in `evidra-core`, schema v3 in `evidra-store`, and
-band tables plus facet projection in `evidra-engine`. Not yet wired into `evidra-cli` — no crate
+band tables plus facet projection in `evidra-engine`. Not yet wired into `evidra` — no crate
 depends on `evidra-engine`, so the slice is reachable only through the library API today.
 
 **Gate:** eleven conformance sections and twenty-one property invariants, all passing.

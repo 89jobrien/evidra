@@ -7,7 +7,6 @@ rust-version.workspace = true
 authors.workspace = true
 license.workspace = true
 readme = "../../README.md"
-publish = false
 
 [dependencies]
 chrono.workspace = true
