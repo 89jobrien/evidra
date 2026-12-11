@@ -1,0 +1,31 @@
+rust:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/**"]
+evidra-adapters:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/evidra-adapters/**"]
+evidra-core:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/evidra-core/**"]
+evidra-engine:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/evidra-engine/**"]
+evidra-store:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/evidra-store/**"]
+evidra:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/evidra/**"]
+ci:
+  - changed-files:
+      - any-glob-to-any-file: [".github/workflows/**", ".github/actions/**"]
+docs:
+  - changed-files:
+      - any-glob-to-any-file: ["**/*.md"]
+deps:
+  - changed-files:
+      - any-glob-to-any-file:
+          ["Cargo.toml", "Cargo.lock", "crates/*/Cargo.toml"]
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ["tests/**", "crates/*/tests/**"]
